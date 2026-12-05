@@ -1,0 +1,12 @@
+* { box-sizing: border-box; }
+html { color-scheme: light dark; }
+body { margin: 0; font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif; }
+header { border-bottom: 1px solid color-mix(in srgb, currentColor 20%, transparent); }
+nav, main { max-width: 44rem; margin-inline: auto; padding-inline: 1.5rem; }
+nav { display: flex; gap: 1.5rem; padding-block: .8rem; }
+main { padding-block: 2rem 4rem; overflow-wrap: anywhere; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.35; margin: 0 0 1.4rem; }
+h2 { font-size: 1.2rem; line-height: 1.5; margin: 2rem 0 .5rem; }
+p { margin: .5rem 0 1rem; }
+a { text-underline-offset: .18em; }
+a[aria-current="page"] { font-weight: 700; }
